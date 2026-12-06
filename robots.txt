@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /private/
+
+Host: https://jhansimalleti264.github.io
+Sitemap: https://jhansimalleti264.github.io/sitemap.xml
